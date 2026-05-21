@@ -1,0 +1,8 @@
+quantum-localization-sim/
+├── src/
+│   └── model.py             # Paste the Python class I provided earlier here
+├── notebooks/
+│   └── exploration.ipynb    # You can add your Jupyter notebook here later
+├── README.md                # A text file for your project description
+├── requirements.txt         # A text file listing your dependencies
+└── .gitignore               # A text file telling Git what NOT to upload
